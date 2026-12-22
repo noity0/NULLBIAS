@@ -37,143 +37,65 @@ REQUIRED_FILES = [
     "agents/finaljudge.md",
     "workflows/deep-analysis.md",
     "workflows/feasibility-audit.md",
-    "workflows/research-verification.md",
-    "workflows/failure-analysis.md",
-    "workflows/future-prediction.md",
-    "frameworks/truth-scoring.md",
-    "frameworks/evidence-grading.md",
-    "frameworks/risk-assessment.md",
-    "frameworks/confidence-calibration.md",
-    "templates/project-audit.md",
-    "templates/research-report.md",
-    "templates/final-verdict.md",
-    "tests/anti-sycophancy-tests.md",
-    "tests/hallucination-tests.md",
-    "tests/contradiction-tests.md",
-    "tests/feasibility-tests.md",
-    "schemas/agent-brief.schema.json",
-    "schemas/final-verdict.schema.json",
-    "scripts/validate_repo.py",
-    "scripts/run_evals.py",
-    "examples/01-not-feasible-json-db.md",
-    "examples/02-feasible-internal-automation.md",
-    "examples/03-uncertain-revenue-forecast.md",
-    "domains/software-architecture.md",
-    "domains/financial-and-cost.md",
-    "domains/high-stakes-medical-legal.md",
-    "docs/platform-adapters.md",
-    "docs/runtime-budgets.md",
-    "docs/calibration-log.md",
-]
+    "workflows™\ÙX\˜Ú]™\šYšXØ][Û‹›Y‹ˆÛÜšÙ›İÜËÙ˜Z[\™KX[˜[\Ú\Ë›Y‹ˆÛÜšÙ›İÜËÙ]\™K\™YXİ[Û‹›Y‹ˆ™œ˜[Y]ÛÜšÜËİ]\ØÛÜš[™Ë›Y‹ˆ™œ˜[Y]ÛÜšÜËÙ]šY[˜ÙKYÜ˜Y[™Ë›Y‹ˆ™œ˜[Y]ÛÜšÜËÜš\ÚËX\ÜÙ\ÜÛY[›Y‹ˆ™œ˜[Y]ÛÜšÜËØÛÛ™šY[˜ÙKXØ[Xœ˜][Û‹›Y‹ˆ[\]\ËÜ›Ú™XİX]Y]›Y‹ˆ[\]\ËÜ™\ÙX\˜Ú\™\Ü›Y‹ˆ[\]\ËÙš[˜[]™\™Xİ›Y‹ˆ\İËØ[K\ŞXÛÜ[˜ŞK]\İË›Y‹ˆ\İËÚ[XÚ[˜][Û‹]\İË›Y‹ˆ\İËØÛÛ˜YXİ[Û‹]\İË›Y‹ˆ\İËÙ™X\ÚXš[]K]\İË›Y‹ˆœØÚ[X\ËØYÙ[XœšYY‹œØÚ[XKšœÛÛˆ‹ˆœØÚ[X\ËÙš[˜[]™\™XİœØÚ[XKšœÛÛˆ‹ˆœØÜš\Ëİ˜[Y]WÜ™\ËœH‹ˆœØÜš\ËÜ[—Ù]˜[ËœH‹ˆ™^[\\ËÌK[›İY™X\ÚX›KZœÛÛ‹Y‹›Y‹ˆ™^[\\ËÌ‹Y™X\ÚX›KZ[\›˜[X]]ÛX][Û‹›Y‹ˆ™^[\\ËÌË][˜Ù\Z[‹\™]™[YKY›Ü™XØ\İ›Y‹ˆ™ÛXZ[œËÜÛÙØ\™KX\˜Ú]Xİ\™K›Y‹ˆ™ÛXZ[œËÙš[˜[˜ÚX[X[™XÛÜİ›Y‹ˆ™ÛXZ[œËÚYÚ\İZÙ\Ë[YYXØ[[YØ[›Y‹ˆ™ØÜËÜ]›Ü›KXY\\œË›Y‹ˆ™ØÜËÜ[[YKXYÙ]Ë›Y‹ˆ™ØÜËØØ[Xœ˜][Û‹[ÙË›Y‹—B‚”‘TURT‘QĞÓÓSPS‘ÈHÂˆ‹Ûİ™\›Z[™‹ˆ‹İ]‹ˆ‹Ü™X[]KXÚXÚÈ‹ˆ‹ÙY\\™\ÙX\˜Ú‹ˆ‹Ù˜Z[\™K]\İ‹ˆ‹Ù]\™XØ\İ‹ˆ‹Ù]š[ËXY›ØØ]H‹ˆ‹ÛÜ[Z^™H‹ˆ‹ØÛÜİX]Y]‹ˆ‹Ùš[˜[]™\™Xİ‹ˆ‹Ù˜XİXÚXÚÈ‹—B‚’S•T“SÔ‘Q—Ô‘HH™K˜ÛÛ\[Jˆˆ—Š
+Î˜YÙ[ßÛÜšÙ›İÜßœ˜[Y]ÛÜšÜß[\]\ß\İßØÚ[X\ßØÜš\ß^[\\ßÛXZ[œßØÜÊKÖĞKV˜K^ŒNWË—WJ×ŠÎ›YœÛÛŸJJWˆ‚ŠB‚‚™Yˆ˜[Y]J›Ûİˆ]
+HOˆ\VÛ\İÜİ—KXİÜİ‹[WN‚ˆ\œ›ÜœÎˆ\İÜİ—HH×Bˆİ]ÈHÂˆ™š[\×ØÚXÚÙYˆˆœ™Yœ×ØÚXÚÙYˆˆœØÚ[X\×ØÚXÚÙYˆˆœÚÚ[Û[™\ÈˆˆB‚ˆ›Üˆ™[[ˆ‘TURT‘QÑ’STÎ‚ˆ]H›ÛİÈ™[ˆYˆ›İ]š\×Ùš[J
+N‚ˆ\œ›ÜœË˜\[™
+ˆ“Z\ÜÚ[™È™\]Z\™Yš[NˆÜ™[HŠBˆÛÛ[YBˆÚ^™HH]œİ]
 
-REQUIRED_COMMANDS = [
-    "/overmind",
-    "/truth",
-    "/reality-check",
-    "/deep-research",
-    "/failure-test",
-    "/futurecast",
-    "/optimize",
-    "/cost-audit",
-    "/optimize",
-    "/cost-audit",
-    "/verdict",
-    "/fact-check",
-]
+KœİÜÚ^™BˆYˆÚ^™HL‚ˆ\œ›ÜœË˜\[™
+ˆ‘š[H\X\œÈ[\KÜİXˆ
+ÜÚ^™_H]\ÊNˆÜ™[HŠBˆİ]ÖÈ™š[\×ØÚXÚÙY—H
+ÏHB‚ˆÈ˜[Y]HÒÒS›YˆÚÚ[Ü]H›ÛİÈ”ÒÒS›Y‚ˆYˆÚÚ[Ü]š\×Ùš[J
+N‚ˆÚÚ[İ^HÚÚ[Ü]œ™XYİ^
+[˜ÛÙ[™ÏH]‹NŠBˆ[™\ÈHÚÚ[İ^œÜ][™\Ê
+Bˆİ]ÖÈœÚÚ[Û[™\È—HH[Š[™\ÊBˆYˆ[Š[™\ÊHHL‚ˆ\œ›ÜœË˜\[™
+ˆ”ÒÒS›Y\ÈÛ[Š[™\Ê_H[™\È
+]\İ™HL
+KˆŠBˆYˆ—LŒMˆ[ˆÚÚ[İ^Üˆ—LŒLÈˆ[ˆÚÚ[İ^‚ˆ\œ›ÜœË˜\[™
+”ÒÒS›YÛÛZ[œÈ[KY\ÚÜˆ[‹Y\ÚÚ\˜Xİ\œËˆŠB‚ˆ›WÛX]ÚH™K›X]Ú
+ˆ—‹KKWŠŠÊW‹KKWˆ‹ÚÚ[İ^™K”ÊBˆYˆ›İ›WÛX]Ú‚ˆ\œ›ÜœË˜\[™
+”ÒÒS›Y\ÈZ\ÜÚ[™È˜[YPSSœ›ÛX]\‹ˆŠBˆ[ÙN‚ˆ›HH›WÛX]Ú™Ü›İ\
+JBˆ˜[YWÛHH™KœÙX\˜Ú
+ˆ—›˜[YN—ÊŠŠÊI‹›K™K“JBˆ\Ø×ÛHH™KœÙX\˜Ú
+ˆ—™\ØÜš\[Û—ÊŠŠÊI‹›K™K“JBˆYˆ›İ˜[YWÛHÜˆ›İ™K›X]Ú
+ˆ—–ØK^ŒNWJÊVØK^ŒNWJÊJ‰‹˜[YWÛK™Ü›İ\
+JKœİš\
 
-INTERNAL_REF_RE = re.compile(
-    r"\b((?:agents|workflows|frameworks|templates|tests|schemas|scripts|examples|domains|docs)/[A-Za-z0-9_.\-]+\.(?:md|json|py))\b"
-)
+JN‚ˆ\œ›ÜœË˜\[™
+”ÒÒS›Yœ›ÛX]\ˆ	Û˜[YIÈ]\İ™HİÙ\˜Ø\ÙHÙX˜X‹XØ\ÙKˆŠBˆYˆ›İ\Ø×ÛHÜˆ[Š\Ø×ÛK™Ü›İ\
+JKœİš\
 
-
-def validate(root: Path) -> tuple[list[str], dict[str, int]]:
-    errors: list[str] = []
-    stats = {
-        "files_checked": 0,
-        "refs_checked": 0,
-        "schemas_checked": 0,
-        "skill_lines": 0,
-    }
-
-    for rel in REQUIRED_FILES:
-        path = root / rel
-        if not path.is_file():
-            errors.append(f"Missing required file: {rel}")
-            continue
-        size = path.stat().st_size
-        if size < 50:
-            errors.append(f"File appears empty/stab ({size} bytes): {rel}")
-        stats["files_checked"] += 1
-
-    # Validate SKILL.md
-    skill_path = root / "SKILL.md"
-    if skill_path.is_file():
-        skill_text = skill_path.read_text(encoding="utf-8")
-        lines = skill_text.splitlines()
-        stats["skill_lines"] = len(lines)
-        if len(lines) >= 500:
-            errors.append(f"SKILL.md has {len(lines)} lines (must be < 500).")
-        if "\u2014" in skill_text or "\u2013" in skill_text:
-            errors.append("SKILL.md contains em-dash or en-dash characters.")
-
-        fm_match = re.match(r"^---\n(.*?)\n---\n", skill_text, re.S)
-        if not fm_match:
-            errors.append("SKILL.md is missing valid YAML frontmatter.")
-        else:
-            fm = fm_match.group(1)
-            name_m = re.search(r"^name:\s*(.+)$", fm, re.M)
-            desc_m = re.search(r"^description:\s*(.+)$", fm, re.M)
-            if not name_m or not re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", name_m.group(1).strip()):
-                errors.append("SKILL.md frontmatter 'name' must be lowercase kebab-case.")
-            if not desc_m or len(desc_m.group(1).strip()) > 1024:
-                errors.append("SKILL.md frontmatter 'description' missing or > 1024 chars.")
-
-        for cmd in REQUIRED_COMMANDS:
-            if cmd not in skill_text:
-                errors.append(f"Command missing from SKILL.md: {cmd}")
-
-    # Validate JSON schemas
-    for rel in REQUIRED_FILES:
-        if rel.endswith(".json"):
-            p = root / rel
-            if p.is_file():
-                try:
-                    data = json.loads(p.read_text(encoding="utf-8"))
-                    if "$schema" not in data or "required" not in data:
-                        errors.append(f"JSON schema missing $schema or required: {rel}")
-                    stats["schemas_checked"] += 1
-                except json.JSONDecodeError as exc:
-                    errors.append(f"Invalid JSON in {rel}: {exc}")
-
-    # Validate internal references across markdown files
-    for rel in REQUIRED_FILES:
-        if not rel.endswith(".md"):
-            continue
-        p = root / rel
-        if not p.is_file():
-            continue
-        content = p.read_text(encoding="utf-8")
-        for ref in INTERNAL_REF_RE.findall(content):
-            stats["refs_checked"] += 1
-            if not (root / ref).is_file():
-                errors.append(f"Broken reference in {rel} -> {ref}")
-
-    return errors, stats
-
-
-def main() -> int:
-    root = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent
-    errors, stats = validate(root)
-    print(f"Repository: {root}")
-    print(f"Files checked: {stats['files_checked']}/{len(REQUIRED_FILES)}")
-    print(f"JSON schemas checked: {stats['schemas_checked']}")
-    print(f"Internal references checked: {stats['refs_checked']}")
-    print(f"SKILL.md line count: {stats['skill_lines']}")
-    print(f"Errors: {len(errors)}")
-    for err in errors:
-        print(f"  [ERROR] {err}")
-    return 1 if errors else 0
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())
+JHˆL‚ˆ\œ›ÜœË˜\[™
+”ÒÒS›Yœ›ÛX]\ˆ	Ù\ØÜš\[Û‰ÈZ\ÜÚ[™ÈÜˆˆLÚ\œËˆŠB‚ˆ›ÜˆÛY[ˆ‘TURT‘QĞÓÓSPS‘Î‚ˆYˆÛY›İ[ˆÚÚ[İ^‚ˆ\œ›ÜœË˜\[™
+ˆÛÛ[X[™Z\ÜÚ[™Èœ›ÛHÒÒS›YˆØÛYHŠB‚ˆÈ˜[Y]H”ÓÓˆØÚ[X\Âˆ›Üˆ™[[ˆ‘TURT‘QÑ’STÎ‚ˆYˆ™[™[™İÚ]
+‹šœÛÛˆŠN‚ˆH›ÛİÈ™[ˆYˆš\×Ùš[J
+N‚ˆN‚ˆ]HHœÛÛ‹›ØYÊœ™XYİ^
+[˜ÛÙ[™ÏH]‹NŠJBˆYˆ‰ØÚ[XHˆ›İ[ˆ]HÜˆœ™\]Z\™Yˆ›İ[ˆ]N‚ˆ\œ›ÜœË˜\[™
+ˆ’”ÓÓˆØÚ[XHZ\ÜÚ[™È	ØÚ[XHÜˆ™\]Z\™YˆÜ™[HŠBˆİ]ÖÈœØÚ[X\×ØÚXÚÙY—H
+ÏHBˆ^Ù\œÛÛ‹’”ÓÓ‘XÛÙQ\œ›Üˆ\È^Î‚ˆ\œ›ÜœË˜\[™
+ˆ’[˜[Y”ÓÓˆ[ˆÜ™[NˆÙ^ßHŠB‚ˆÈ˜[Y]H[\›˜[™Y™\™[˜Ù\ÈXÜ›ÜÜÈX\šÙİÛˆš[\Âˆ›Üˆ™[[ˆ‘TURT‘QÑ’STÎ‚ˆYˆ›İ™[™[™İÚ]
+‹›YŠN‚ˆÛÛ[YBˆH›ÛİÈ™[ˆYˆ›İš\×Ùš[J
+N‚ˆÛÛ[YBˆÛÛ[Hœ™XYİ^
+[˜ÛÙ[™ÏH]‹NŠBˆ›Üˆ™Yˆ[ˆS•T“SÔ‘Q—Ô‘K™š[™[
+ÛÛ[
+N‚ˆİ]ÖÈœ™Yœ×ØÚXÚÙY—H
+ÏHBˆYˆ›İ
+›ÛİÈ™YŠKš\×Ùš[J
+N‚ˆ\œ›ÜœË˜\[™
+ˆœ›ÚÙ[ˆ™Y™\™[˜ÙH[ˆÜ™[HOˆÜ™YŸHŠB‚ˆ™]\›ˆ\œ›ÜœËİ]Â‚‚™YˆXZ[Š
+HOˆ[‚ˆ›ÛİH]
+Ş\Ë˜\™İ–ÌWJKœ™\ÛÛ™J
+HYˆ[ŠŞ\Ë˜\™İŠHˆH[ÙH]
+×Ùš[W×ÊKœ™\ÛÛ™J
+Kœ\™[œ\™[ˆ\œ›ÜœËİ]ÈH˜[Y]J›Ûİ
+Bˆš[
+ˆ”™\ÜÚ]ÜNˆÜ›ÛİHŠBˆš[
+ˆ‘š[\ÈÚXÚÙYˆÜİ]ÖÉÙš[\×ØÚXÚÙY	×_KŞÛ[Š‘TURT‘QÑ’STÊ_HŠBˆš[
+ˆ’”ÓÓˆØÚ[X\ÈÚXÚÙYˆÜİ]ÖÉÜØÚ[X\×ØÚXÚÙY	×_HŠBˆš[
+ˆ’[\›˜[™Y™\™[˜Ù\ÈÚXÚÙYˆÜİ]ÖÉÜ™Yœ×ØÚXÚÙY	×_HŠBˆš[
+ˆ”ÒÒS›Y[™HÛİ[ˆÜİ]ÖÉÜÚÚ[Û[™\É×_HŠBˆš[
+ˆ‘\œ›ÜœÎˆÛ[Š\œ›ÜœÊ_HŠBˆ›Üˆ\œˆ[ˆ\œ›ÜœÎ‚ˆš[
+ˆˆÑT”“Ô—HÙ\œŸHŠBˆ™]\›ˆHYˆ\œ›ÜœÈ[ÙH‚‚šYˆ×Û˜[YW×ÈOH—×ÛXZ[—×È‚ˆ˜Z\ÙHŞ\İ[Q^]
+XZ[Š
+JB

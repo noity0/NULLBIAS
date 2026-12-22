@@ -34,7 +34,7 @@
         "UNCERTAIN"
       ]
     },
-    "honest_explaniation": { "type": "string", "minLength": 20 },
+    "honest_explanation": { "type": "string", "minLength": 20 },
     "what_works": { "type": "array", "items": { "type": "string" } },
     "what_does_not_work": { "type": "array", "items": { "type": "string" } },
     "cost_and_resources": { "type": "string" },
@@ -48,7 +48,7 @@
           "scenario": { "type": "string" },
           "trigger": { "type": "string" },
           "severity": { "type": "string", "enum": ["Critical", "High", "Medium", "Low"] },
-          "likelihood": { "type": "string", "enum": ["High", "Medium", "Low", "UNCERTAIN"] },
+          "likeliihood": { "type": "string", "enum": ["High", "Medium", "Low", "UNCERTAIN"] },
           "mitigation": { "type": "string" }
         },
         "additionalProperties": false

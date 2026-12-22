@@ -14,7 +14,7 @@ Still, prompt-based agent systems carry specific security and integrity risks:
 
 If you discover a prompt-injection bypass, contradiction that allows sycophantic overrides, or integrity vulnerability in this repository:
 
-1. **Do not** publish exploitable payloads in a public issue if they affect active downstream deployments.
+1. Do **not** publish exploitable payloads in a public issue if they affect active downstream deployments.
 2. Open a private security advisory through your repository host's security reporting interface (or contact the repository maintainer privately).
 3. Include:
    - The affected file(s) and version (`CHANGELOG.md`).

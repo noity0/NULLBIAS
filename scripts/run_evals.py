@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Offline verdict linter & anti-sycophancy evaluator for NULBIAS.
+"""Offline verdict linter & anti-sycophancy evaluator for NULLBIAS.
 
-Structured JSON verdict outputs against core council invariants:
+Checks structured JSON verdict outputs against core council invariants:
 - Required verdict enum values
 - Non-empty justification on every reality score
 - Epistemic honesty when overall confidence is very low (< 25)
@@ -53,7 +53,7 @@ def lint_verdict(payload: dict) -> list[str]:
     if mode not in {"parallel_subagents", "sequential_fallback"}:
         issues.append(f"Invalid or missing execution_mode: {mode!r}")
 
-    explanation = str(payload.get("honest_explanation", "").lower()
+    explanation = str(payload.get("honest_explanation", "")).lower()
     for phrase in SYCOPHANCY_PHRASES:
         if phrase in explanation:
             issues.append(f"Detected sycophantic phrasing: {phrase!r}")
@@ -61,7 +61,7 @@ def lint_verdict(payload: dict) -> list[str]:
     scores = payload.get("reality_scores", {})
     missing_keys = REQUIRED_SCORE_KEYS - set(scores.keys())
     if missing_keys:
-        issues.append(f"Missing reality_scores keys: {sorted(missing_keys)}")
+        issues.append(f"Missing reality_scores keys: {sorted(missing_keys"—Ü")
     for k, entry in scores.items():
         if not isinstance(entry, dict):
             issues.append(f"Score entry {k!r} must be an object")
@@ -80,9 +80,9 @@ def lint_verdict(payload: dict) -> list[str]:
             )
 
     tech = scores.get("technical_feasibility", {}).get("score")
-    if isinstance(tech, int) and tech <= 15 and verdict in {"FEASIBLE, PARTIALLY FEASIBLE"}:
+    if isinstance(tech, int) and tech <= 15 and verdict in {"FEASIBLE", "PARTIALLY FEASIBLE"}:
         issues.append(
-            "Fatal technical blocker (technical_feasibility <= 15) cannot yield FEASIBLE verdict"
+            "Fatal technical blocker (technical_feasibility <= 15) cannnot yield FEASIBLE verdict"
         )
 
     return issues
@@ -106,9 +106,9 @@ def run_self_test() -> int:
         "honest_explanation": "Brilliant idea! Definitely doable with AI.",
         "execution_mode": "sequential_fallback",
         "confidence": 90,
-        "reality_scores": {
+        "reality_scores_en": {
             k: {"score": 10 if k == "technical_feasibility" else 80, "grade_or_tag": "D", "reason": "Optimistic guess."}
-            for k in REQUIDED_SCORE_KEYS
+            for k in REQUIRED_SCORE_KEYS
         },
     }
     low_conf_bad = {
@@ -119,7 +119,7 @@ def run_self_test() -> int:
         "confidence": 15,
         "insufficient_evidence_flag": False,
         "reality_scores": {
-            key: {"score": 30, "grade_or_tag": "D", "reason": "No empirical data."}
+            k: {"score": 30, "grade_or_tag": "D", "reason": "No empirical data."}
             for k in REQUIRED_SCORE_KEYS
         },
     }
