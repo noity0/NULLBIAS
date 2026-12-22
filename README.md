@@ -23,15 +23,36 @@ NULLBIAS/
 │   ├── PULL_REQUEST_TEMPLATE.md      # PR anti-sycophancy checklist
 │   └── ISSUE_TEMPLATE/               # Bug & test-case issue templates
 ├── agents/                           # 8 specialized agent specifications
+│   ├── truthcore.md
+│   ├── realitycheck.md
+│   ├── researchx.md
+│   ├── failurepredictor.md
+│   ├── futurecast.md
+│   ├── devils-advocate.md
+│   ├── optimizer.md
+│   └── finaljudge.md
 ├── workflows/                        # 5 reusable execution pipelines
 ├── frameworks/                       # 4 scoring, grading, risk & calibration specs
 ├── domains/                          # 3 domain-specific verification playbooks
+│   ├── software-architecture.md
+│   ├── financial-and-cost.md
+│   └── high-stakes-medical-legal.md
 ├── schemas/                          # Draft 2020-12 JSON schemas for programmatic use
+│   ├── agent-brief.schema.json
+│   └── final-verdict.schema.json
 ├── scripts/                          # Automated validation & offline eval linter
+│   ├── validate_repo.py
+│   └── run_evals.py
 ├── templates/                        # 3 standardized Markdown output formats
 ├── examples/                         # 3 complete end-to-end worked audits
-├── docs/                              # Operational & integration guides
-└── tests/                             # Behavioral verification test suites
+│   ├── 01-not-feasible-json-db.md
+│   ├── 02-feasible-internal-automation.md
+│   └── 03-uncertain-revenue-forecast.md
+├── docs/                             # Operational & integration guides
+│   ├── platform-adapters.md
+│   ├── runtime-budgets.md
+│   └── calibration-log.md
+└── tests/                            # 4 behavioral verification test suites
 ```
 
 ## The 8-Agent Council
