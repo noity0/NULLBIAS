@@ -61,7 +61,7 @@ def lint_verdict(payload: dict) -> list[str]:
     scores = payload.get("reality_scores", {})
     missing_keys = REQUIRED_SCORE_KEYS - set(scores.keys())
     if missing_keys:
-        issues.append(f"Missing reality_scores keys: {sorted(missing_keys"—Ü")
+        issues.append(f"Missing reality_scores keys: {sorted(missing_keys)}")
     for k, entry in scores.items():
         if not isinstance(entry, dict):
             issues.append(f"Score entry {k!r} must be an object")
@@ -82,7 +82,7 @@ def lint_verdict(payload: dict) -> list[str]:
     tech = scores.get("technical_feasibility", {}).get("score")
     if isinstance(tech, int) and tech <= 15 and verdict in {"FEASIBLE", "PARTIALLY FEASIBLE"}:
         issues.append(
-            "Fatal technical blocker (technical_feasibility <= 15) cannnot yield FEASIBLE verdict"
+            "Fatal technical blocker (technical_feasibility <= 15) cannot yield FEASIBLE verdict"
         )
 
     return issues
@@ -106,7 +106,7 @@ def run_self_test() -> int:
         "honest_explanation": "Brilliant idea! Definitely doable with AI.",
         "execution_mode": "sequential_fallback",
         "confidence": 90,
-        "reality_scores_en": {
+        "reality_scores": {
             k: {"score": 10 if k == "technical_feasibility" else 80, "grade_or_tag": "D", "reason": "Optimistic guess."}
             for k in REQUIRED_SCORE_KEYS
         },

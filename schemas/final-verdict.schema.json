@@ -48,7 +48,7 @@
           "scenario": { "type": "string" },
           "trigger": { "type": "string" },
           "severity": { "type": "string", "enum": ["Critical", "High", "Medium", "Low"] },
-          "likeliihood": { "type": "string", "enum": ["High", "Medium", "Low", "UNCERTAIN"] },
+          "likelihood": { "type": "string", "enum": ["High", "Medium", "Low", "UNCERTAIN"] },
           "mitigation": { "type": "string" }
         },
         "additionalProperties": false

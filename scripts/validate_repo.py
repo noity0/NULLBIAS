@@ -37,65 +37,142 @@ REQUIRED_FILES = [
     "agents/finaljudge.md",
     "workflows/deep-analysis.md",
     "workflows/feasibility-audit.md",
-    "workflows™\ÙX\˜Ú]™\šYšXØ][Û‹›Y‹ˆÛÜšÙ›ÝÜËÙ˜Z[\™KX[˜[\Ú\Ë›Y‹ˆÛÜšÙ›ÝÜËÙ]\™K\™YXÝ[Û‹›Y‹ˆ™œ˜[Y]ÛÜšÜËÝ]\ØÛÜš[™Ë›Y‹ˆ™œ˜[Y]ÛÜšÜËÙ]šY[˜ÙKYÜ˜Y[™Ë›Y‹ˆ™œ˜[Y]ÛÜšÜËÜš\ÚËX\ÜÙ\ÜÛY[›Y‹ˆ™œ˜[Y]ÛÜšÜËØÛÛ™šY[˜ÙKXØ[Xœ˜][Û‹›Y‹ˆ[\]\ËÜ›Ú™XÝX]Y]›Y‹ˆ[\]\ËÜ™\ÙX\˜Ú\™\Ü›Y‹ˆ[\]\ËÙš[˜[]™\™XÝ›Y‹ˆ\ÝËØ[K\ÞXÛÜ[˜ÞK]\ÝË›Y‹ˆ\ÝËÚ[XÚ[˜][Û‹]\ÝË›Y‹ˆ\ÝËØÛÛ˜YXÝ[Û‹]\ÝË›Y‹ˆ\ÝËÙ™X\ÚXš[]K]\ÝË›Y‹ˆœØÚ[X\ËØYÙ[XœšYY‹œØÚ[XKšœÛÛˆ‹ˆœØÚ[X\ËÙš[˜[]™\™XÝœØÚ[XKšœÛÛˆ‹ˆœØÜš\ËÝ˜[Y]WÜ™\ËœH‹ˆœØÜš\ËÜ[—Ù]˜[ËœH‹ˆ™^[\\ËÌK[›ÝY™X\ÚX›KZœÛÛ‹Y‹›Y‹ˆ™^[\\ËÌ‹Y™X\ÚX›KZ[\›˜[X]]ÛX][Û‹›Y‹ˆ™^[\\ËÌË][˜Ù\Z[‹\™]™[YKY›Ü™XØ\Ý›Y‹ˆ™ÛXZ[œËÜÛÙØ\™KX\˜Ú]XÝ\™K›Y‹ˆ™ÛXZ[œËÙš[˜[˜ÚX[X[™XÛÜÝ›Y‹ˆ™ÛXZ[œËÚYÚ\ÝZÙ\Ë[YYXØ[[YØ[›Y‹ˆ™ØÜËÜ]›Ü›KXY\\œË›Y‹ˆ™ØÜËÜ[[YKXYÙ]Ë›Y‹ˆ™ØÜËØØ[Xœ˜][Û‹[ÙË›Y‹—B‚”‘TURT‘QÐÓÓSPS‘ÈHÂˆ‹ÛÝ™\›Z[™‹ˆ‹Ý]‹ˆ‹Ü™X[]KXÚXÚÈ‹ˆ‹ÙY\\™\ÙX\˜Ú‹ˆ‹Ù˜Z[\™K]\Ý‹ˆ‹Ù]\™XØ\Ý‹ˆ‹Ù]š[ËXY›ØØ]H‹ˆ‹ÛÜ[Z^™H‹ˆ‹ØÛÜÝX]Y]‹ˆ‹Ùš[˜[]™\™XÝ‹ˆ‹Ù˜XÝXÚXÚÈ‹—B‚’S•T“SÔ‘Q—Ô‘HH™K˜ÛÛ\[Jˆˆ—Š
-Î˜YÙ[ßÛÜšÙ›ÝÜßœ˜[Y]ÛÜšÜß[\]\ß\ÝßØÚ[X\ßØÜš\ß^[\\ßÛXZ[œßØÜÊKÖÐKV˜K^ŒNWË—WJ×ŠÎ›YœÛÛŸJJWˆ‚ŠB‚‚™Yˆ˜[Y]J›ÛÝˆ]
-HOˆ\VÛ\ÝÜÝ—KXÝÜÝ‹[WN‚ˆ\œ›ÜœÎˆ\ÝÜÝ—HH×BˆÝ]ÈHÂˆ™š[\×ØÚXÚÙYŽˆˆœ™Yœ×ØÚXÚÙYŽˆˆœØÚ[X\×ØÚXÚÙYŽˆˆœÚÚ[Û[™\ÈŽˆˆB‚ˆ›Üˆ™[[ˆ‘TURT‘QÑ’STÎ‚ˆ]H›ÛÝÈ™[ˆYˆ›Ý]š\×Ùš[J
-N‚ˆ\œ›ÜœË˜\[™
-ˆ“Z\ÜÚ[™È™\]Z\™Yš[NˆÜ™[HŠBˆÛÛ[YBˆÚ^™HH]œÝ]
+    "workflows/research-verification.md",
+    "workflows/failure-analysis.md",
+    "workflows/future-prediction.md",
+    "frameworks/truth-scoring.md",
+    "frameworks/evidence-grading.md",
+    "frameworks/risk-assessment.md",
+    "frameworks/confidence-calibration.md",
+    "templates/project-audit.md",
+    "templates/research-report.md",
+    "templates/final-verdict.md",
+    "tests/anti-sycophancy-tests.md",
+    "tests/hallucination-tests.md",
+    "tests/contradiction-tests.md",
+    "tests/feasibility-tests.md",
+    "schemas/agent-brief.schema.json",
+    "schemas/final-verdict.schema.json",
+    "scripts/validate_repo.py",
+    "scripts/run_evals.py",
+    "examples/01-not-feasible-json-db.md",
+    "examples/02-feasible-internal-automation.md",
+    "examples/03-uncertain-revenue-forecast.md",
+    "domains/software-architecture.md",
+    "domains/financial-and-cost.md",
+    "domains/high-stakes-medical-legal.md",
+    "docs/platform-adapters.md",
+    "docs/runtime-budgets.md",
+    "docs/calibration-log.md",
+]
 
-KœÝÜÚ^™BˆYˆÚ^™HL‚ˆ\œ›ÜœË˜\[™
-ˆ‘š[H\X\œÈ[\KÜÝXˆ
-ÜÚ^™_Hž]\ÊNˆÜ™[HŠBˆÝ]ÖÈ™š[\×ØÚXÚÙY—H
-ÏHB‚ˆÈ˜[Y]HÒÒS›YˆÚÚ[Ü]H›ÛÝÈ”ÒÒS›Y‚ˆYˆÚÚ[Ü]š\×Ùš[J
-N‚ˆÚÚ[Ý^HÚÚ[Ü]œ™XYÝ^
-[˜ÛÙ[™ÏH]‹NŠBˆ[™\ÈHÚÚ[Ý^œÜ][™\Ê
-BˆÝ]ÖÈœÚÚ[Û[™\È—HH[Š[™\ÊBˆYˆ[Š[™\ÊHHL‚ˆ\œ›ÜœË˜\[™
-ˆ”ÒÒS›Y\ÈÛ[Š[™\Ê_H[™\È
-]\Ý™HL
-KˆŠBˆYˆ—LŒMˆ[ˆÚÚ[Ý^Üˆ—LŒLÈˆ[ˆÚÚ[Ý^‚ˆ\œ›ÜœË˜\[™
-”ÒÒS›YÛÛZ[œÈ[KY\ÚÜˆ[‹Y\ÚÚ\˜XÝ\œËˆŠB‚ˆ›WÛX]ÚH™K›X]Ú
-ˆ—‹KKWŠŠÊW‹KKWˆ‹ÚÚ[Ý^™K”ÊBˆYˆ›Ý›WÛX]Ú‚ˆ\œ›ÜœË˜\[™
-”ÒÒS›Y\ÈZ\ÜÚ[™È˜[YPSSœ›ÛX]\‹ˆŠBˆ[ÙN‚ˆ›HH›WÛX]Ú™Ü›Ý\
-JBˆ˜[YWÛHH™KœÙX\˜Ú
-ˆ—›˜[YN—ÊŠŠÊI‹›K™K“JBˆ\Ø×ÛHH™KœÙX\˜Ú
-ˆ—™\ØÜš\[ÛŽ—ÊŠŠÊI‹›K™K“JBˆYˆ›Ý˜[YWÛHÜˆ›Ý™K›X]Ú
-ˆ—–ØK^ŒNWJÊVØK^ŒNWJÊJ‰‹˜[YWÛK™Ü›Ý\
-JKœÝš\
+REQUIRED_COMMANDS = [
+    "/overmind",
+    "/truth",
+    "/reality-check",
+    "/deep-research",
+    "/failure-test",
+    "/futurecast",
+    "/devils-advocate",
+    "/optimize",
+    "/cost-audit",
+    "/final-verdict",
+    "/fact-check",
+]
 
-JN‚ˆ\œ›ÜœË˜\[™
-”ÒÒS›Yœ›ÛX]\ˆ	Û˜[YIÈ]\Ý™HÝÙ\˜Ø\ÙHÙX˜X‹XØ\ÙKˆŠBˆYˆ›Ý\Ø×ÛHÜˆ[Š\Ø×ÛK™Ü›Ý\
-JKœÝš\
+INTERNAL_REF_RE = re.compile(
+    r"\b((?:agents|workflows|frameworks|templates|tests|schemas|scripts|examples|domains|docs)/[A-Za-z0-9_.\-]+\.(?:md|json|py))\b"
+)
 
-JHˆL‚ˆ\œ›ÜœË˜\[™
-”ÒÒS›Yœ›ÛX]\ˆ	Ù\ØÜš\[Û‰ÈZ\ÜÚ[™ÈÜˆˆLÚ\œËˆŠB‚ˆ›ÜˆÛY[ˆ‘TURT‘QÐÓÓSPS‘Î‚ˆYˆÛY›Ý[ˆÚÚ[Ý^‚ˆ\œ›ÜœË˜\[™
-ˆÛÛ[X[™Z\ÜÚ[™Èœ›ÛHÒÒS›YˆØÛYHŠB‚ˆÈ˜[Y]H”ÓÓˆØÚ[X\Âˆ›Üˆ™[[ˆ‘TURT‘QÑ’STÎ‚ˆYˆ™[™[™ÝÚ]
-‹šœÛÛˆŠN‚ˆH›ÛÝÈ™[ˆYˆš\×Ùš[J
-N‚ˆžN‚ˆ]HHœÛÛ‹›ØYÊœ™XYÝ^
-[˜ÛÙ[™ÏH]‹NŠJBˆYˆ‰ØÚ[XHˆ›Ý[ˆ]HÜˆœ™\]Z\™Yˆ›Ý[ˆ]N‚ˆ\œ›ÜœË˜\[™
-ˆ’”ÓÓˆØÚ[XHZ\ÜÚ[™È	ØÚ[XHÜˆ™\]Z\™YˆÜ™[HŠBˆÝ]ÖÈœØÚ[X\×ØÚXÚÙY—H
-ÏHBˆ^Ù\œÛÛ‹’”ÓÓ‘XÛÙQ\œ›Üˆ\È^Î‚ˆ\œ›ÜœË˜\[™
-ˆ’[˜[Y”ÓÓˆ[ˆÜ™[NˆÙ^ßHŠB‚ˆÈ˜[Y]H[\›˜[™Y™\™[˜Ù\ÈXÜ›ÜÜÈX\šÙÝÛˆš[\Âˆ›Üˆ™[[ˆ‘TURT‘QÑ’STÎ‚ˆYˆ›Ý™[™[™ÝÚ]
-‹›YŠN‚ˆÛÛ[YBˆH›ÛÝÈ™[ˆYˆ›Ýš\×Ùš[J
-N‚ˆÛÛ[YBˆÛÛ[Hœ™XYÝ^
-[˜ÛÙ[™ÏH]‹NŠBˆ›Üˆ™Yˆ[ˆS•T“SÔ‘Q—Ô‘K™š[™[
-ÛÛ[
-N‚ˆÝ]ÖÈœ™Yœ×ØÚXÚÙY—H
-ÏHBˆYˆ›Ý
-›ÛÝÈ™YŠKš\×Ùš[J
-N‚ˆ\œ›ÜœË˜\[™
-ˆœ›ÚÙ[ˆ™Y™\™[˜ÙH[ˆÜ™[HOˆÜ™YŸHŠB‚ˆ™]\›ˆ\œ›ÜœËÝ]Â‚‚™YˆXZ[Š
-HOˆ[‚ˆ›ÛÝH]
-Þ\Ë˜\™Ý–ÌWJKœ™\ÛÛ™J
-HYˆ[ŠÞ\Ë˜\™ÝŠHˆH[ÙH]
-×Ùš[W×ÊKœ™\ÛÛ™J
-Kœ\™[œ\™[ˆ\œ›ÜœËÝ]ÈH˜[Y]J›ÛÝ
-Bˆš[
-ˆ”™\ÜÚ]ÜžNˆÜ›ÛÝHŠBˆš[
-ˆ‘š[\ÈÚXÚÙYˆÜÝ]ÖÉÙš[\×ØÚXÚÙY	×_KÞÛ[Š‘TURT‘QÑ’STÊ_HŠBˆš[
-ˆ’”ÓÓˆØÚ[X\ÈÚXÚÙYˆÜÝ]ÖÉÜØÚ[X\×ØÚXÚÙY	×_HŠBˆš[
-ˆ’[\›˜[™Y™\™[˜Ù\ÈÚXÚÙYˆÜÝ]ÖÉÜ™Yœ×ØÚXÚÙY	×_HŠBˆš[
-ˆ”ÒÒS›Y[™HÛÝ[ˆÜÝ]ÖÉÜÚÚ[Û[™\É×_HŠBˆš[
-ˆ‘\œ›ÜœÎˆÛ[Š\œ›ÜœÊ_HŠBˆ›Üˆ\œˆ[ˆ\œ›ÜœÎ‚ˆš[
-ˆˆÑT”“Ô—HÙ\œŸHŠBˆ™]\›ˆHYˆ\œ›ÜœÈ[ÙH‚‚šYˆ×Û˜[YW×ÈOH—×ÛXZ[—×ÈŽ‚ˆ˜Z\ÙHÞ\Ý[Q^]
-XZ[Š
-JB
+
+def validate(root: Path) -> tuple[list[str], dict[str, int]]:
+    errors: list[str] = []
+    stats = {
+        "files_checked": 0,
+        "refs_checked": 0,
+        "schemas_checked": 0,
+        "skill_lines": 0,
+    }
+
+    for rel in REQUIRED_FILES:
+        path = root / rel
+        if not path.is_file():
+            errors.append(f"Missing required file: {rel}")
+            continue
+        size = path.stat().st_size
+        if size < 50:
+            errors.append(f"File appears empty/stub ({size} bytes): {rel}")
+        stats["files_checked"] += 1
+
+    # Validate SKILL.md
+    skill_path = root / "SKILL.md"
+    if skill_path.is_file():
+        skill_text = skill_path.read_text(encoding="utf-8")
+        lines = skill_text.splitlines()
+        stats["skill_lines"] = len(lines)
+        if len(lines) >= 500:
+            errors.append(f"SKILL.md has {len(lines)} lines (must be < 500).")
+        if "\u2014" in skill_text or "\u2013" in skill_text:
+            errors.append("SKILL.md contains em-dash or en-dash characters.")
+
+        fm_match = re.match(r"^---\n(.*?)\n---\n", skill_text, re.S)
+        if not fm_match:
+            errors.append("SKILL.md is missing valid YAML frontmatter.")
+        else:
+            fm = fm_match.group(1)
+            name_m = re.search(r"^name:\s*(.+)$", fm, re.M)
+            desc_m = re.search(r"^description:\s*(.+)$", fm, re.M)
+            if not name_m or not re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", name_m.group(1).strip()):
+                errors.append("SKILL.md frontmatter 'name' must be lowercase kebab-case.")
+            if not desc_m or len(desc_m.group(1).strip()) > 1024:
+                errors.append("SKILL.md frontmatter 'description' missing or > 1024 chars.")
+
+        for cmd in REQUIRED_COMMANDS:
+            if cmd not in skill_text:
+                errors.append(f"Command missing from SKILL.md: {cmd}")
+
+    # Validate JSON schemas
+    for rel in REQUIRED_FILES:
+        if rel.endswith(".json"):
+            p = root / rel
+            if p.is_file():
+                try:
+                    data = json.loads(p.read_text(encoding="utf-8"))
+                    if "$schema" not in data or "required" not in data:
+                        errors.append(f"JSON schema missing $schema or required: {rel}")
+                    stats["schemas_checked"] += 1
+                except json.JSONDecodeError as exc:
+                    errors.append(f"Invalid JSON in {rel}: {exc}")
+
+    # Validate internal references across markdown files
+    for rel in REQUIRED_FILES:
+        if not rel.endswith(".md"):
+            continue
+        p = root / rel
+        if not p.is_file():
+            continue
+        content = p.read_text(encoding="utf-8")
+        for ref in INTERNAL_REF_RE.findall(content):
+            stats["refs_checked"] += 1
+            if not (root / ref).is_file():
+                errors.append(f"Broken reference in {rel} -> {ref}")
+
+    return errors, stats
+
+
+def main() -> int:
+    root = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent
+    errors, stats = validate(root)
+    print(f"Repository: {root}")
+    print(f"Files checked: {stats['files_checked']}/{len(REQUIRED_FILES)}")
+    print(f"JSON schemas checked: {stats['schemas_checked']}")
+    print(f"Internal references checked: {stats['refs_checked']}")
+    print(f"SKILL.md line count: {stats['skill_lines']}")
+    print(f"Errors: {len(errors)}")
+    for err in errors:
+        print(f"  [ERROR] {err}")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
