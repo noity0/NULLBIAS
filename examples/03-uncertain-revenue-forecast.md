@@ -46,9 +46,9 @@ Any single-number forecast provided at this stage would have near-zero predictiv
 - **1 Month (Speculative):** Still in discovery/prototype phase if scoping properly.
 - **6 Months (Speculative):** Either validated small paying base or stalled launch depending on distribution and retention.
 - **1 Year (Speculative):** Iterated product-market fit, pivoted niche, or shut down.
-- **Best Case:** Validated painful problem + strong viral/organic channel accelerates paid adoption. (Probability: UNCERTAIN)
-- **Realistic Case:** Slower initial revenue while iterating on positioning, pricing, and retention. (Probability: UNCERTAIN)
-- **Worst Case:** Months of build time yield minimal downloads and near-zero paying users. (Probability: UNCERTAIN)
+- **Best Case:** Validated painful problem + strong viral/organic channel accelerates paid adoption. *(Probability: UNCERTAIN)*
+- **Realistic Case:** Slower initial revenue while iterating on positioning, pricing, and retention. *(Probability: UNCERTAIN)*
+- **Worst Case:** Months of build time yield minimal downloads and near-zero paying users. *(Probability: UNCERTAIN)*
 
 ## BETTER ALTERNATIVE
 
@@ -62,7 +62,7 @@ Replace forecasting with **de-risking milestones**:
 | Dimension | Score (0-100) | Evidence Grade / Tag | Reason |
 | --- | --- | --- | --- |
 | Technical Feasibility | 60 | [ASSUMPTION] | Typical mobile apps are buildable, though exact features are unspecified |
-| Practical Feasibility | 20 | [ESTIMATE] | Zero audience/pricing/prototype makes $100k MRR in 6 months extremely demanding |
+| Practical Feasibility | 20 | [ESTIMATE] | Zero audience/pricing/prototype makes `$100k MRR` in 6 months extremely demanding |
 | Reliability | 15 | Grade D | No product, market, or execution data exists to anchor expectations |
 | Cost Efficiency | 30 | [ASSUMPTION] | Committing full budget without validation risks total sunk cost |
 | Scalability | 50 | [ASSUMPTION] | Mobile distribution can scale technically once unit economics work |
