@@ -114,3 +114,7 @@ See `docs/platform-adapters.md` for installation steps across Gemini Skills, Cla
 ## Version & License
 
 Current version: `1.1.0` (see `CHANGELOG.md`). Released under the [MIT License](LICENSE).
+
+## Tags
+
+`ai-agents` `multi-agent` `llm` `agent-skills` `prompt-engineering` `anti-sycophancy` `fact-checking` `critical-thinking` `decision-making` `claude-code` `codex` `opencode`
